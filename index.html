@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LUFS Meter — Free Online Loudness, True Peak &amp; Spotify Penalty Checker | deVee</title>
+    <meta
+      name="description"
+      content="Measure Integrated LUFS, True Peak (dBTP), Loudness Range (LRA), and Spotify, Apple Music, YouTube &amp; TikTok loudness normalization instantly — 100% free and private in your browser."
+    />
+    <meta
+      name="keywords"
+      content="LUFS meter online, loudness checker, spotify loudness penalty, true peak meter, EBU R128, ITU-R BS.1770, check LUFS free, mastering loudness tool, deVee tools"
+    />
+    <link rel="canonical" href="https://lufs-meter.devee-music.com/" />
+    <meta property="og:title" content="LUFS Meter — Free Online Loudness &amp; True Peak Checker | deVee" />
+    <meta
+      property="og:description"
+      content="Check Integrated LUFS, True Peak (dBTP), LRA, and streaming platform gain adjustments for Spotify, Apple Music &amp; YouTube. 100% client-side &amp; free."
+    />
+    <meta property="og:url" content="https://lufs-meter.devee-music.com/" />
+    <meta property="og:image" content="https://lufs-meter.devee-music.com/lufs-meter-logo.png" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="LUFS Meter — Free Online Loudness Checker | deVee" />
+    <meta
+      name="twitter:description"
+      content="Measure Integrated LUFS, True Peak (dBTP), LRA &amp; Spotify/Apple Music normalization right in your browser."
+    />
+    <meta name="twitter:image" content="https://lufs-meter.devee-music.com/lufs-meter-logo.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
+    <link rel="apple-touch-icon" href="/favicon-192.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "LUFS Meter",
+            "url": "https://lufs-meter.devee-music.com",
+            "applicationCategory": "MultimediaApplication",
+            "operatingSystem": "Any (Web Browser)",
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+            "description": "Free browser-based ITU-R BS.1770-4 loudness analyzer measuring Integrated LUFS, Short-Term Max, Momentary Max, Loudness Range (LRA), True Peak (dBTP), and streaming platform normalization for Spotify, Apple Music, YouTube, Tidal, and Amazon Music.",
+            "creator": { "@type": "Organization", "name": "deVee Studio", "url": "https://www.devee-music.com" }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How accurate is this online LUFS Meter?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It implements the ITU-R BS.1770-4 K-weighting filter, 400ms gated Integrated LUFS, 3-second Short-Term LUFS, EBU R128 Loudness Range (LRA), and 4x oversampled True Peak (dBTP) directly inside your browser."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Are my unreleased mixes or masters uploaded to a server?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Decoding and loudness analysis run 100% locally in your browser using the Web Audio API — your audio never leaves your device."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-black text-white antialiased selection:bg-teal-500/40 selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

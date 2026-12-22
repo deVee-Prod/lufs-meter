@@ -1,0 +1,17 @@
+{
+  "framework": "vite",
+  "headers": [
+    {
+      "source": "/lufs-meter-logo.png",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=2592000" }
+      ]
+    },
+    {
+      "source": "/favicon-(.*).png",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=2592000" }
+      ]
+    }
+  ]
+}
