@@ -1,5 +1,5 @@
 {
-  "name": "LUFS Meter — deVee Tools",
+  "name": "LUFS Meter \u2014 deVee Tools",
   "short_name": "LUFS Meter",
   "start_url": "/",
   "display": "standalone",
@@ -7,13 +7,13 @@
   "theme_color": "#067b85",
   "icons": [
     {
-      "src": "/favicon-192-v2.png",
+      "src": "/favicon-192-v3.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/lufs-meter-logo-v2.png",
+      "src": "/favicon-512-v3.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
