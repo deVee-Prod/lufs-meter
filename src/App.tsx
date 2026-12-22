@@ -292,7 +292,7 @@ export default function App() {
           {!analyzing && !result && (
             <div className="relative z-10 flex-1 flex flex-col items-center justify-center text-center px-5 sm:px-10">
               <img
-                src="/lufs-meter-logo.png"
+                src="/lufs-meter-logo-v2.png"
                 alt="LUFS Meter"
                 width={48}
                 height={48}
@@ -354,7 +354,7 @@ export default function App() {
               <div className="flex items-center justify-between gap-3 border-b border-white/[0.08] pb-3">
                 <div className="flex items-center gap-2.5 min-w-0">
                   <img
-                    src="/lufs-meter-logo.png"
+                    src="/lufs-meter-logo-v2.png"
                     alt=""
                     width={24}
                     height={24}
