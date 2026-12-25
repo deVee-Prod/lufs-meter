@@ -3,31 +3,34 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>LUFS Meter — Free Online Loudness, True Peak &amp; Spotify Penalty Checker | deVee</title>
+    <title>LUFS Meter — Online Loudness &amp; Spotify LUFS Checker | deVee</title>
     <meta
       name="description"
-      content="Measure Integrated LUFS, True Peak (dBTP), Loudness Range (LRA), and Spotify, Apple Music, YouTube &amp; TikTok loudness normalization instantly — 100% free and private in your browser."
+      content="Check Integrated LUFS, True Peak (dBTP), Loudness Range (LRA), and Spotify, Apple Music &amp; YouTube normalization penalties online — 100% private in browser."
     />
     <meta
       name="keywords"
       content="LUFS meter online, loudness checker, spotify loudness penalty, true peak meter, EBU R128, ITU-R BS.1770, check LUFS free, mastering loudness tool, deVee tools"
     />
     <link rel="canonical" href="https://lufs-meter.devee-music.com/" />
+    <meta property="og:site_name" content="LUFS Meter by deVee" />
     <meta property="og:title" content="LUFS Meter — Free Online Loudness &amp; True Peak Checker | deVee" />
     <meta
       property="og:description"
       content="Check Integrated LUFS, True Peak (dBTP), LRA, and streaming platform gain adjustments for Spotify, Apple Music &amp; YouTube. 100% client-side &amp; free."
     />
     <meta property="og:url" content="https://lufs-meter.devee-music.com/" />
-    <meta property="og:image" content="https://lufs-meter.devee-music.com/lufs-meter-logo-v2.png" />
+    <meta property="og:image" content="https://lufs-meter.devee-music.com/opengraph-image-v2.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="LUFS Meter — Free Online Loudness Checker | deVee" />
     <meta
       name="twitter:description"
       content="Measure Integrated LUFS, True Peak (dBTP), LRA &amp; Spotify/Apple Music normalization right in your browser."
     />
-    <meta name="twitter:image" content="https://lufs-meter.devee-music.com/lufs-meter-logo-v2.png" />
+    <meta name="twitter:image" content="https://lufs-meter.devee-music.com/twitter-image-v2.png" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32-v4.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16-v4.png" />
     <link rel="icon" sizes="32x32" href="/favicon-v4.ico" />
@@ -53,17 +56,48 @@
         "@context": "https://schema.org",
         "@graph": [
           {
+            "@type": "WebSite",
+            "@id": "https://lufs-meter.devee-music.com/#website",
+            "name": "deVee Music",
+            "alternateName": "LUFS Meter by deVee",
+            "url": "https://lufs-meter.devee-music.com/"
+          },
+          {
             "@type": "SoftwareApplication",
+            "@id": "https://lufs-meter.devee-music.com/#app",
             "name": "LUFS Meter",
-            "url": "https://lufs-meter.devee-music.com",
+            "url": "https://lufs-meter.devee-music.com/",
             "applicationCategory": "MultimediaApplication",
             "operatingSystem": "Any (Web Browser)",
-            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-            "description": "Free browser-based ITU-R BS.1770-4 loudness analyzer measuring Integrated LUFS, Short-Term Max, Momentary Max, Loudness Range (LRA), True Peak (dBTP), and streaming platform normalization for Spotify, Apple Music, YouTube, Tidal, and Amazon Music.",
-            "creator": { "@type": "Organization", "name": "deVee Studio", "url": "https://www.devee-music.com" }
+            "browserRequirements": "Requires modern HTML5 browser",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "description": "Check Integrated LUFS, True Peak (dBTP), Loudness Range (LRA), and Spotify, Apple Music & YouTube normalization penalties online — 100% private in browser.",
+            "featureList": [
+              "ITU-R BS.1770-4 K-weighted Integrated, Short-Term Max, and Momentary LUFS",
+              "4x oversampled True Peak (dBTP), Sample Peak, and EBU R128 Loudness Range (LRA)",
+              "Exact gain penalty check for Spotify (-14), Apple Music (-16), YouTube (-14), Tidal, and Club",
+              "Interactive waveform player with live A/B loudness-normalized playback preview",
+              "100% private client-side Web Audio analysis with zero server uploads"
+            ],
+            "isPartOf": {
+              "@type": "WebSite",
+              "name": "deVee Music",
+              "url": "https://www.devee-music.com/"
+            },
+            "creator": {
+              "@type": "Organization",
+              "name": "deVee Studio",
+              "url": "https://www.devee-music.com"
+            }
           },
           {
             "@type": "FAQPage",
+            "@id": "https://lufs-meter.devee-music.com/#faq",
             "mainEntity": [
               {
                 "@type": "Question",
@@ -89,6 +123,7 @@
   </head>
   <body class="bg-black text-white antialiased selection:bg-teal-500/40 selection:text-white">
     <div id="root"></div>
+    <noscript><h1>LUFS Meter by deVee</h1><p>Check Integrated LUFS, True Peak (dBTP), Loudness Range (LRA), and Spotify, Apple Music &amp; YouTube normalization penalties online — 100% private in browser. Enable JavaScript to run this free browser tool.</p></noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
